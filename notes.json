@@ -1,0 +1,11 @@
+{
+  "project": "hello-github",
+  "purpose": "Learn the basic roles of Git, VS Code, GitHub, Markdown, JSON, and HTML.",
+  "status": "learning",
+  "nextSteps": [
+    "Open the folder in VS Code",
+    "Edit one file",
+    "Check changes with Git",
+    "Commit the first version"
+  ]
+}
