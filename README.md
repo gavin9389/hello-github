@@ -14,3 +14,7 @@ This is a small practice project for learning Git, VS Code, GitHub, Markdown, JS
 2. Read and edit the three files.
 3. Use Git to record changes.
 4. Later, publish the project to GitHub.
+
+## I made my first edit in VS Code.
+
+This is my second edit.
